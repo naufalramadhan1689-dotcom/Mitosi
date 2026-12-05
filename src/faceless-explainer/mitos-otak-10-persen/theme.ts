@@ -1,0 +1,22 @@
+export const THEME = {
+  bgPrimary: '#0D1117',
+  bgElevated: '#161B22',
+  bgCard: '#1C2330',
+  borderSubtle: 'rgba(255, 255, 255, 0.12)',
+  borderAccent: 'rgba(255, 214, 10, 0.45)',
+  accent: '#FFD60A',
+  accentSoft: 'rgba(255, 214, 10, 0.16)',
+  accentGlow: 'rgba(255, 214, 10, 0.35)',
+  textPrimary: '#F8FAFC',
+  textSecondary: '#94A3B8',
+  danger: '#FF5A5F',
+  success: '#34D399',
+  fontSans: 'Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif',
+  width: 1080,
+  height: 1920,
+  fps: 30,
+  safeTop: 180,
+  safeBottom: 320,
+  safeX: 72,
+} as const;
+  
