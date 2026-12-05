@@ -35,7 +35,6 @@ export const BEATS: readonly BeatConfig[] = [
     startFrame: 0,
     durationFrames: 150, // 0s - 5s
     voFile: 'vo-01-hook.mp3',
-    stockFile: 'stock-brain-glow.mp4',
     keyword: '10%',
     sublabel: 'MITOS ATAU FAKTA?',
   },
@@ -61,7 +60,6 @@ export const BEATS: readonly BeatConfig[] = [
     startFrame: 270,
     durationFrames: 180, // 9s - 15s
     voFile: 'vo-03-penjelasan.mp3',
-    stockFile: 'stock-neurons.mp4',
     keyword: 'AKTIF',
     sublabel: 'SELURUH BAGIAN OTAK BEKERJA',
   },
@@ -70,7 +68,6 @@ export const BEATS: readonly BeatConfig[] = [
     label: 'Fungsi Harian',
     startFrame: 450,
     durationFrames: 180, // 15s - 21s
-    stockFile: 'stock-daily-activity.mp4',
     keyword: 'TERHUBUNG',
     functionChips: ['GERAK', 'BICARA', 'INGATAN', 'EMOSI'],
   },
@@ -79,7 +76,6 @@ export const BEATS: readonly BeatConfig[] = [
     label: 'Bukti Pemindaian Otak',
     startFrame: 630,
     durationFrames: 180, // 21s - 27s
-    stockFile: 'stock-mri-scan.mp4',
     keyword: 'PEMINDAIAN',
     sublabel: 'TIDAK ADA AREA MENGANGGUR',
   },
@@ -88,7 +84,6 @@ export const BEATS: readonly BeatConfig[] = [
     label: 'Konsumsi Energi Otak',
     startFrame: 810,
     durationFrames: 90, // 27s - 30s
-    stockFile: 'stock-energy.mp4',
     keyword: 'ENERGI BESAR',
     sublabel: 'SEBANDING DENGAN PERANNYA',
   },
@@ -105,4 +100,3 @@ export const BEATS: readonly BeatConfig[] = [
 
 export const assetUrl = (fileName: string): string =>
   `${ASSET_BASE_PATH}/${fileName}`;
-      
